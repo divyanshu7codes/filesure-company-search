@@ -2,7 +2,9 @@
 
 A responsive company directory built for the FileSure take-home assessment. It searches the 600 records supplied in the assessment CSV. It is not an official or live registry.
 
-**Live demo:** https://filesure-company-search-divyanshu.amberpanel7.chatgpt.site
+**Primary live demo (Netlify):** https://filesure-company-search-gqdr.netlify.app/
+
+**Backup live demo (ChatGPT):** https://filesure-company-search-divyanshu.amberpanel7.chatgpt.site
 
 **Dataset:** FileSure supplied these 600 fictional company records for its take-home assessment, which requests a public code repository and live demo. The dataset is included for that assessment; no separate dataset license or broader reuse permission was supplied.
 
@@ -16,7 +18,7 @@ npm test
 npm run build
 npm run preview
 ```
-The production output is in `dist/`. To deploy on a static host such as Vercel, import your GitHub repository as a Vite project, use `npm run build` as the build command and `dist` as the output directory. No environment variables or API keys are required.
+The production output is in `dist/`. To deploy on a static host such as Netlify, import your GitHub repository as a Vite project, use `npm run build` as the build command and `dist` as the output directory. No environment variables or API keys are required.
 
 ## Architecture
 
